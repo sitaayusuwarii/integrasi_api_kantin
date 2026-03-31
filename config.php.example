@@ -1,0 +1,13 @@
+<?php
+
+// Database Config
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'nama_database');
+
+// Fonnte Config
+define('WA_TOKEN', 'ISI_DENGAN_TOKEN_KAMU');
+define('WA_TARGET', '628XXXXXXXXXX');
+
+?>
